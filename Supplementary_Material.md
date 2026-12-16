@@ -1,15 +1,17 @@
 # Supplementary Material
 
 for **"A Computational Framework for Adaptive Learning Services in Education"**  
-Aysu Ismayilova, Johan Jeuring, and Onuralp Ulusoy  
-Utrecht University and National Education Lab Artificial Intelligence (NOLAI), The Netherlands
+Aysu Ismayilova<sup>1,2</sup>, Johan Jeuring<sup>1,2</sup>, and Onuralp Ulusoy<sup>1,2</sup>  
+<sup>1</sup> Department of Information and Computing Sciences, Utrecht University, Utrecht, The Netherlands  
+<sup>2</sup> National Education Lab Artificial Intelligence (NOLAI), Radboud University, Nijmegen, The Netherlands  
+Corresponding author: a.ismayilova@uu.nl
 
-This document contains material that supports, but is not needed to follow, the main article. Section numbers such as "Section 4.6" refer to the main article. A PDF version (`supplementary_material.pdf`) with the same content is provided alongside this file. Table S3 (Section S5) is also available as a separate file, `learner_modeling_services.md`, and as a CSV file, `learner_modeling_services.csv`.
+This document contains material that supports, but is not needed to follow, the main article. Section numbers such as "Section 4.6" refer to the main article.
 
 ## Contents
 
-- [S1 Prompt for Coding Adaptive Learning Services](#s1-prompt-for-coding-adaptive-learning-services) (Section 2.2)
-- [S2 Prompt for Screening Records for Additional Services](#s2-prompt-for-screening-records-for-additional-services) (Section 2.2)
+- [S1 Prompt for Coding Adaptive Learning Services](#s1-prompt-for-coding-adaptive-learning-services) (Section 3.2)
+- [S2 Prompt for Screening Records for Additional Services](#s2-prompt-for-screening-records-for-additional-services) (Section 3.2)
 - [S3 Project Descriptions and Identified Services](#s3-project-descriptions-and-identified-services) (Section 4.6), including Table S1
 - [S4 Comparison of Projects Mapped by Two Groups](#s4-comparison-of-projects-mapped-by-two-groups) (Section 4.8), Table S2
 - [S5 Studies Underlying Table 2 of the Main Article](#s5-studies-underlying-table-2-of-the-main-article) (Section 4.2), Table S3
