@@ -9,11 +9,10 @@ Corresponding author: a.ismayilova@uu.nl
 
 ## Contents
 
-- [S1 Prompt for Coding Adaptive Learning Services](#s1-prompt-for-coding-adaptive-learning-services) (Section 3.2)
-- [S2 Prompt for Screening Records for Additional Services](#s2-prompt-for-screening-records-for-additional-services) (Section 3.2)
-- [S3 Project Descriptions and Identified Services](#s3-project-descriptions-and-identified-services) (Section 4.6), including Table S1
-- [S4 Comparison of Projects Mapped by Two Groups](#s4-comparison-of-projects-mapped-by-two-groups) (Section 4.8), Table S2
-- [S5 Studies Underlying Table 2 of the Main Article](#s5-studies-underlying-table-2-of-the-main-article) (Section 4.2), Table S3
+- [S1 Prompt for Coding Adaptive Learning Services](#s1-prompt-for-coding-adaptive-learning-services) 
+- [S3 Project Descriptions and Identified Services](#s3-project-descriptions-and-identified-services) 
+- [S4 Comparison of Projects Mapped by Two Groups](#s4-comparison-of-projects-mapped-by-two-groups) 
+- [S5 Studies Underlying Table 2 of the Main Article](#s5-studies-underlying-table-2-of-the-main-article) 
 - [References](#references)
 
 ## S1 Prompt for Coding Adaptive Learning Services
