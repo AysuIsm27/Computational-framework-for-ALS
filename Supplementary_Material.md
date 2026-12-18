@@ -6,7 +6,6 @@ Aysu Ismayilova<sup>1,2</sup>, Johan Jeuring<sup>1,2</sup>, and Onuralp Ulusoy<s
 <sup>2</sup> National Education Lab Artificial Intelligence (NOLAI), Radboud University, Nijmegen, The Netherlands  
 Corresponding author: a.ismayilova@uu.nl
 
-This document contains material that supports, but is not needed to follow, the main article. Section numbers such as "Section 4.6" refer to the main article.
 
 ## Contents
 
